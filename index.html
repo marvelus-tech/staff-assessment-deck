@@ -8,6 +8,10 @@
 const BRAND_NAME = "Frontline AI Partners"; /* wordmark in every footer, document title */
 const BRAND_URL  = "";              /* "Book at ..." line on the last slide; empty hides the line until a URL is supplied */
 const FOCUS_STEPS = true;           /* true: Next steps through the active line on list slides before moving on */
+/* Contact details on the last slide. Fill any of these in; empty ones stay hidden. */
+const CONTACT_NAME  = "";
+const CONTACT_PHONE = "";
+const CONTACT_EMAIL = "";
 </script>
 <title>Staff-level AI and automation assessment</title>
 <style>
@@ -77,6 +81,7 @@ h1,h2,h3,p,li{text-wrap:pretty}
 .note{font-size:16px;line-height:1.5;color:var(--grey);margin-top:22px}
 .note b{font-weight:600;color:var(--ink)}
 .note .u{color:var(--ink);font-weight:500}
+.note.contact{display:flex;flex-wrap:wrap;gap:8px 32px}
 
 /* ---------- gradient feature card ---------- */
 .gcard{position:relative;border-radius:var(--r);overflow:visible;flex:none;min-height:auto;color:#fff;isolation:isolate}
@@ -302,10 +307,11 @@ aside.notes{display:none}
   <header class="top"><span class="eyebrow">Who we are</span></header>
   <div class="body who">
     <p class="statement">We ask your staff where their week actually goes, put a&nbsp;dollar figure on every repeat task, then build the digital support and automations that <span class="grad-text">win those hours back.</span></p>
-    <div class="gcard g-forest vcard who-card"><span class="v">15 - 150 staff</span><span class="vc">Roughly, small and medium businesses</span></div>
+    <div class="gcard g-forest vcard who-card"><span class="v">1 - 150 staff</span><span class="vc">From a one person business up to medium businesses</span></div>
   </div>
   <aside class="notes">
-    <p>We're based in Melbourne. We work with small and medium businesses, roughly 15 - 150 staff.</p>
+    <p>We're based in Melbourne. We work with businesses from 1 person up to about 150 staff.</p>
+    <p>That includes the one person business, like a plumber who also does the reception, accounts, billing, support and calendar.</p>
     <p>What we build: digital support for calls and chats, quoting help, follow ups and automations for the repeat work the assessment finds.</p>
   </aside>
 </section>
@@ -316,12 +322,12 @@ aside.notes{display:none}
   <div class="body low indent">
     <ol class="fl fl-xl">
       <li class="fi" data-fi="0"><span class="mono">01</span>We interview the people doing the work.</li>
-      <li class="fi" data-fi="1"><span class="mono">02</span>Then we show you, <span class="grad-text">in dollars,</span> where your team's time goes.</li>
+      <li class="fi" data-fi="1"><span class="mono">02</span>Then we show you, <span class="grad-text">in time and money,</span> where your team's week goes.</li>
     </ol>
   </div>
   <aside class="notes">
     <p>Two moves, that's the whole method.</p>
-    <p>First we talk to your team about their real working day. Then we turn what they tell us into hours and dollars, so you can see which fixes are worth paying for.</p>
+    <p>First we talk to your team about their real working day. Then we turn what they tell us into time and money, so you can see which fixes are worth paying for.</p>
   </aside>
 </section>
 
@@ -339,19 +345,19 @@ aside.notes{display:none}
     </div>
     <div>
       <div class="gcard g-forest vcard vswap" style="height:236px">
-        <div data-fi="0"><div class="v">15 minute chat</div><div class="vc">With each person, after a short survey</div></div>
+        <div data-fi="0"><div class="v">From 15 min</div><div class="vc">Initial chat by staff role, after a short survey</div></div>
         <div data-fi="1"><div class="v">Hours and dollars</div><div class="vc">Every repeat task, ranked by value</div></div>
         <div data-fi="2"><div class="v">A working demo</div><div class="vc">On your own paperwork</div></div>
       </div>
       <ul class="cl">
-        <li data-fi="0"><span class="mono">01</span><span>A short survey, then a 15 minute chat with each person.</span></li>
+        <li data-fi="0"><span class="mono">01</span><span>A short survey, then an initial chat by staff role. From 15 minutes, depending on the number of activities and complexity. More complex or higher risk tasks may require a separate session.</span></li>
         <li data-fi="1"><span class="mono">02</span><span>Every repeat task in hours and dollars, ranked by value.</span></li>
         <li data-fi="2"><span class="mono">03</span><span>We walk your leadership through it, with a working demo on your own paperwork.</span></li>
       </ul>
     </div>
   </div>
   <aside class="notes">
-    <p>Part 1: your team fills in a short survey, about 5 minutes, and it ends with each person booking a 15 minute chat with us. We record the chats with an AI note taker.</p>
+    <p>Part 1: your team fills in a short survey, about 5 minutes, then we hold an initial chat by staff role. That chat runs from 15 minutes, depending on the number of activities and complexity. More complex or higher risk tasks may require a separate session. We record the chats with an AI note taker.</p>
     <p>Part 2: the findings report. Every task in times per week, minutes each, hours a year and dollars a year, ranked by value. No names.</p>
     <p>Part 3: we present it to you and your leadership, including one working demo built on your own redacted paperwork, like a quote or an invoice.</p>
   </aside>
@@ -366,31 +372,32 @@ aside.notes{display:none}
       <ul class="fl fl-l indent" style="margin-top:34px">
         <li class="fi" data-fi="0">Nobody is being assessed</li>
         <li class="fi" data-fi="1">No names in the report</li>
-        <li class="fi" data-fi="2">About 20 minutes per person</li>
+        <li class="fi" data-fi="2">From 20 minutes per staff role</li>
       </ul>
     </div>
     <div>
-      <div class="gcard g-olive vcard" style="height:250px;margin-top:6px"><div class="v" style="font-size:88px">20 min</div><div class="vc">About 20 minutes per person. Tasks, not jobs</div></div>
+      <div class="gcard g-olive vcard" style="height:250px;margin-top:6px"><div class="v" style="font-size:72px">From 20 min</div><div class="vc">Per staff role, depending on activities and complexity</div></div>
     </div>
   </div>
   <aside class="notes">
     <p>When staff worry about their jobs, the honest answers dry up. So every chat opens the same way: this is about tasks, not jobs, and nobody is being assessed.</p>
     <p>Answers are grouped by task and role, never by name. The goal is to remove grunt work so people can do more interesting work.</p>
-    <p>Time cost to your team: a 5 minute survey and a 15 minute chat each. One call for you.</p>
+    <p>Time cost to your team: a 5 minute survey and an initial chat by staff role, from 15 minutes depending on the number of activities and complexity. More complex or higher risk tasks may require a separate session. One call for you.</p>
     <p>For you, that means honest numbers, not guarded ones.</p>
   </aside>
 </section>
 
 <!-- 7 THE MATHS -->
-<section class="slide" data-title="Every answer becomes a dollar figure">
+<section class="slide" data-title="Every task becomes a dollar figure">
   <header class="top"><span class="eyebrow">Part 2: the findings report</span></header>
   <div class="body low">
-    <h2>Every answer becomes a dollar figure.</h2>
-    <div class="formula"><span class="t">times a week</span><span class="op">×</span><span class="t">minutes each</span><span class="op">×</span><span class="t">your pay rate</span><span class="op">=</span><span class="res gcard g-olive"><span>dollars a year</span></span></div>
+    <h2>Every task becomes a dollar figure.</h2>
+    <p class="mono" style="margin-top:56px">For each task</p>
+    <div class="formula" style="margin-top:18px"><span class="t">X times a week</span><span class="op">×</span><span class="t">minutes each</span><span class="op">×</span><span class="t">your pay rate</span><span class="op">=</span><span class="res gcard g-olive"><span>dollars a year</span></span></div>
     <p class="note" style="margin-top:44px;font-size:20px"><b>Count it, don't guess it.</b> We use your own pay rates.</p>
   </div>
   <aside class="notes">
-    <p>We ask "about how many times a week, about how many minutes each", then multiply by 52 weeks and your pay rate. Counting events works better than asking people to estimate.</p>
+    <p>For each task we ask "about how many times a week, about how many minutes each", then multiply by 52 weeks and your pay rate. Counting events works better than asking people to estimate.</p>
     <p>Illustrative only, not client data: an estimator writing 10 quotes a week at about 60 minutes each is 10 hours a week, about 520 hours a year. At A$53.71 an hour that is about A$27,929 a year.</p>
     <p>If you'd rather not share pay rates, we use the Victorian average.</p>
     <p>Straight talk: recovered time is capacity, not cash, until it's put to use.</p>
@@ -442,7 +449,7 @@ aside.notes{display:none}
     <div class="hrow"><h2 class="m">What's covered every month.</h2><span class="vchip gcard g-olive"><span class="v">About 2</span><span class="vc">Team training sessions a month</span></span></div>
     <ul class="fl rows indent" style="margin-top:30px">
       <li class="fi" data-fi="0"><span class="ti">Builds</span><span class="de">New automations and improvements, by tier.</span></li>
-      <li class="fi" data-fi="1"><span class="ti">Team training</span><span class="de">About 2 sessions a month, on real work.</span></li>
+      <li class="fi" data-fi="1"><span class="ti">Team training</span><span class="de">As required. About 2 sessions a month, on real work.</span></li>
       <li class="fi" data-fi="2"><span class="ti">ROI dashboard</span><span class="de">Hours saved, dollars back, what's live.</span></li>
       <li class="fi" data-fi="3"><span class="ti">Care of live systems</span><span class="de">Monitoring, prompt refresh, connector fixes.</span></li>
       <li class="fi" data-fi="4"><span class="ti">Governance</span><span class="de">AI use policy, AI register, approved tools.</span></li>
@@ -451,7 +458,7 @@ aside.notes{display:none}
   </div>
   <aside class="notes">
     <p>Builds: new automations or improvements each month, at the pace your tier allows. Small tweaks are included.</p>
-    <p>Training: about two team sessions a month, role based and on real work. The exact number depends on the tier.</p>
+    <p>Training: as required, about two team sessions a month, role based and on real work. The exact number depends on the tier.</p>
     <p>A monthly ROI dashboard: hours saved, dollars back, and which systems are live.</p>
     <p>Care of everything we've built: monitoring, prompt and knowledge base refresh, and fixes when connected tools change. Plus office hours.</p>
     <p>Governance upkeep, and vetting of any new AI tools your team wants to use, including cancelling overlapping subscriptions.</p>
@@ -464,11 +471,11 @@ aside.notes{display:none}
   <div class="body">
     <h2>Start with the assessment.</h2>
     <div class="gcard g-forest price-card"><span class="amt">A$1,500 - 6,000</span><span class="by">by headcount</span></div>
-    <p class="note">Credited against month 1 of the retainer</p>
+    <p class="note">Your assessment fee comes off your first month of the retainer.</p>
   </div>
   <aside class="notes">
     <p>The assessment is priced by headcount, A$1,500 - A$6,000, AUD ex GST. Bigger teams mean more interviews.</p>
-    <p>If you go ahead with the retainer, the assessment fee is credited against month 1.</p>
+    <p>If you go ahead with the retainer, your assessment fee comes off your first month of the retainer.</p>
   </aside>
 </section>
 
@@ -479,20 +486,20 @@ aside.notes{display:none}
   <h2 class="m">Three tiers, sized to your team.</h2>
   <div class="tiers">
     <div class="tier" data-fi="0"><div class="lvl mono">Starter</div><div class="nm">AI Foundations</div><div class="pr">A$3,000 - 4,500<small>per month</small></div>
-      <ul><li><b>About 12 - 16 hrs</b> a month</li><li>1 small build a quarter</li><li>15 - 40 staff</li></ul></div>
+      <ul><li><b>About 12 - 16 hrs</b> a month</li><li>1 small build a quarter</li><li>Up to 40 staff</li></ul></div>
     <div class="tier mid" data-fi="1"><div class="lvl mono">Growth</div><div class="nm">AI Operations</div><div class="pr">A$7,500 - 10,000<small>per month</small></div>
       <ul><li><b>About 36 - 44 hrs</b> a month</li><li>1 new build a month</li><li>40 - 100 staff</li></ul></div>
     <div class="tier" data-fi="2"><div class="lvl mono">Full</div><div class="nm">AI Department</div><div class="pr">A$14,000 - 19,000<small>per month</small></div>
       <ul><li><b>About 70 - 90 hrs</b> a month</li><li>2 builds in parallel</li><li>Monthly on-site day</li><li>100 - 150 staff, or regulated</li></ul></div>
   </div>
-  <p class="note" style="margin-top:14px">AUD ex GST. 3 month minimum, then 30 days notice.</p>
+  <p class="note" style="margin-top:14px">AUD ex GST. Paid monthly in advance. 3 month minimum, then 30 days notice.</p>
   </div>
   <aside class="notes">
     <p>Three tiers. Staff counts are a guide, not a rule.</p>
-    <p>Starter, AI Foundations: about 12 - 16 hours a month, one small build a quarter with tweaks monthly. Usually 15 - 40 staff with one or two clear use cases.</p>
+    <p>Starter, AI Foundations: about 12 - 16 hours a month, one small build a quarter with tweaks monthly. Usually up to 40 staff, including one person businesses, with one or two clear use cases.</p>
     <p>Growth, AI Operations: about 36 - 44 hours a month, including one new build a month. Usually 40 - 100 staff.</p>
     <p>Full, AI Department: about 70 - 90 hours a month, two builds in parallel and a monthly on-site day in Melbourne metro. For 100 - 150 staff, or regulated businesses.</p>
-    <p>All AUD ex GST, 3 month minimum then 30 days notice.</p>
+    <p>All AUD ex GST, paid monthly in advance, 3 month minimum then 30 days notice.</p>
   </aside>
 </section>
 
@@ -502,13 +509,13 @@ aside.notes{display:none}
   <div class="body">
     <h2>What's not included.</h2>
     <div class="terms">
-      <ul class="sq muted"><li>Software licences</li><li>API and usage costs</li><li>Large custom builds</li></ul>
-      <ul class="sq muted"><li>Legal advice</li><li>Cyber security advice</li></ul>
+      <ul class="sq muted"><li>Software licences</li><li>API and usage costs</li><li>Notification and message costs</li></ul>
+      <ul class="sq muted"><li>Large custom builds</li><li>Legal advice</li><li>Cyber security advice</li></ul>
     </div>
   </div>
   <aside class="notes">
     <p>Plainly, so there are no surprises later.</p>
-    <p>Software licences, and API and usage costs, are paid by you. Large custom builds sit outside the monthly retainer.</p>
+    <p>Software licences, API and usage costs, and notification and message costs are paid by you. Large custom builds sit outside the monthly retainer.</p>
     <p>We don't give legal advice or cyber security advice. If you need those, use a lawyer or a security specialist.</p>
   </aside>
 </section>
@@ -562,6 +569,7 @@ aside.notes{display:none}
   <div class="body low">
     <h1 style="font-size:96px;margin-top:20px">Book your<br><span class="grad-text">10-minute chat.</span></h1>
     <p class="note" style="margin-top:40px;font-size:18px">Book at <span class="u" data-brand-url></span></p>
+    <p class="note contact" style="margin-top:14px;font-size:18px" data-contact><span class="u" data-c="name"></span><span data-c="phone"></span><span data-c="email"></span></p>
   </div>
   <aside class="notes">
     <p>One ask: book the 10-minute chat, or if we've just had it, book the assessment.</p>
@@ -583,6 +591,13 @@ aside.notes{display:none}
   document.title='How '+BRAND_NAME+' works | Staff-level AI and automation assessment';
   document.querySelectorAll('[data-brand-url]').forEach(function(e){if(BRAND_URL){e.textContent=BRAND_URL}else{var p=e.closest('p');if(p)p.parentNode.removeChild(p)}});
 
+  /* contact line: shows only the details that are filled in */
+  document.querySelectorAll('[data-contact]').forEach(function(p){
+    var v={name:CONTACT_NAME,phone:CONTACT_PHONE,email:CONTACT_EMAIL},any=false;
+    p.querySelectorAll('[data-c]').forEach(function(e){var t=v[e.dataset.c];if(t){e.textContent=t;any=true}else{e.parentNode.removeChild(e)}});
+    if(!any)p.parentNode.removeChild(p);
+  });
+
   /* quiet footer on every slide: brand left, counter centre */
   slides.forEach(function(s,k){
     var f=document.createElement('footer');f.className='foot';
@@ -601,9 +616,7 @@ aside.notes{display:none}
   function defaultF(s){return +(s.dataset.printFocus||0)}
   function resetFocus(){slides.forEach(function(s){if(steps(s))setF(s,defaultF(s))})}
   resetFocus();
-  document.querySelectorAll('.fl .fi,.path .fi,.mo,.tier').forEach(function(e){
-    e.addEventListener('mouseenter',function(){setF(e.closest('.slide'),+e.dataset.fi)});
-  });
+  /* no hover focus: a resting or clicking pointer must never move the active line */
 
   function fit(){var v=document.getElementById('viewport'),w=v.clientWidth||window.innerWidth,h=v.clientHeight||window.innerHeight;var s=Math.min(w/1280,h/720);stage.style.transform='scale('+s+')'}
   function notesFor(k){var a=slides[k].querySelector('aside.notes');return a?a.innerHTML:''}
@@ -611,7 +624,7 @@ aside.notes{display:none}
     i=Math.max(0,Math.min(N-1,n));
     slides.forEach(function(el,k){el.classList.toggle('active',k===i)});
     var s=slides[i], st=steps(s);
-    if(st) setF(s, f==='last'?st-1:(f==='first'?0:defaultF(s)));
+    if(st) setF(s,0); /* entering any slide always starts at the first (top) step */
     document.getElementById('counter').textContent=(i+1)+' / '+N;
     document.getElementById('notes-title').textContent='Speaker notes, slide '+(i+1)+': '+s.getAttribute('data-title');
     var nt=notesFor(i).trim();document.getElementById('notes-text').innerHTML=nt||'<p>No notes for this slide.</p>';
@@ -620,7 +633,7 @@ aside.notes{display:none}
   function next(){var s=slides[i],st=steps(s),f=+(s.dataset.f||0);
     if(FOCUS_STEPS&&st&&f<st-1){setF(s,f+1)} else if(i<N-1){show(i+1,'first')}}
   function prev(){var s=slides[i],st=steps(s),f=+(s.dataset.f||0);
-    if(FOCUS_STEPS&&st&&f>0){setF(s,f-1)} else if(i>0){show(i-1,'last')}}
+    if(FOCUS_STEPS&&st&&f>0){setF(s,f-1)} else if(i>0){show(i-1)}}
   function toggleNotes(){panel.classList.toggle('open');panel.setAttribute('aria-hidden',panel.classList.contains('open')?'false':'true')}
   window.deck={show:show,next:next,prev:prev,count:N,toggleNotes:toggleNotes,resetFocus:resetFocus,current:function(){return i}};
   document.addEventListener('keydown',function(e){
